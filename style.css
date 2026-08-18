@@ -94,6 +94,10 @@ nav {
   font-size: 1.3em;
 }
 
+#country a {
+  text-decoration: none;
+}
+
 #country-title {
   margin-bottom: 20px;
   font-size: 1.5em;
